@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!--
+  ==============================================================================
+  Gunter Industries LLC — Round 3 Finalists: Concept 1 vs. Concept 2 + Stark Aerospace Wordmark
+  ==============================================================================
+  WHAT THIS FILE DOES:
+  - Compares Finalist Concept 1 (Crowned Summit Egg), Finalist Concept 2 (Pure
+    Eclipse Halo Egg), and Hybrid Concept 1.5 (Aerospace Wing-Chevron Summit Egg)
+    paired with custom-engineered Stark Industries / Lockheed-Martin-style
+    Aerospace Vector Wordmarks (with signature diagonal speed-cuts and flush
+    tracked INDUSTRIES bars).
+  ==============================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gunter Industries LLC — Finalist Logo Studio (Concept 1 vs. 2 + Stark Aerospace Type)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Chakra+Petch:ital,wght@0,700;1,700&family=Russo+One&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --olive-main: #729c5a;
+      --olive-bright: #a8c686;
+      --egg-shell: #d9e6c9;
+      --spot-dark: #21353b;
+      --spot-mid: #4a6d66;
+      --slate-bg: #0f172a;
+      --stage-bg: #1c2632;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--slate-bg);
+      color: #f8fafc;
+      padding: 2rem 1.5rem 5rem;
+      line-height: 1.6;
+    }
+    .studio-header {
+      max-width: 1280px; margin: 0 auto 2rem;
+      background: #1e293b; border: 1px solid #334155;
+      padding: 1.5rem 2rem; border-radius: 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .studio-header h1 { font-size: 1.5rem; font-weight: 800; color: #fff; }
+    .studio-header p { font-size: 0.92rem; color: #cbd5e1; max-width: 820px; }
+    .badge-olive {
+      background: rgba(114, 156, 90, 0.2); border: 1px solid var(--olive-main);
+      color: var(--olive-bright); font-weight: 800; font-size: 0.8rem;
+      padding: 0.45rem 1rem; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .concepts-grid {
+      max-width: 1280px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.85rem;
+    }
+    .concept-card {
+      background: #1e293b; border: 2px solid #334155;
+      border-radius: 18px; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .concept-stage {
+      background: var(--stage-bg); min-height: 280px; padding: 2.25rem 1.5rem 1.75rem;
+      display: flex; align-items: center; justify-content: center;
+      border-bottom: 1px solid #334155; position: relative;
+    }
+    .concept-tag {
+      position: absolute; top: 0.85rem; left: 1rem;
+      background: rgba(15, 23, 42, 0.9); border: 1px solid var(--olive-main);
+      color: var(--olive-bright); font-size: 0.73rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 999px;
+    }
+    .concept-body { padding: 1.4rem 1.65rem 1.65rem; display: flex; flex-direction: column; gap: 1rem; }
+    .concept-body h2 { font-size: 1.2rem; font-weight: 800; color: #fff; }
+    .concept-body p { font-size: 0.9rem; color: #cbd5e1; }
+    .biz-card-mockup {
+      background: linear-gradient(135deg, #151e28 0%, #1e2a37 100%);
+      border: 1px solid rgba(168, 198, 134, 0.38);
+      border-radius: 12px; padding: 1.15rem 1.35rem;
+      display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+    .biz-card-info strong { display: block; font-size: 0.92rem; color: #fff; letter-spacing: 0.02em; }
+    .biz-card-info span { display: block; font-size: 0.75rem; color: var(--olive-bright); font-weight: 600; }
+    .biz-card-info small { display: block; font-size: 0.7rem; color: #94a3b8; margin-top: 0.25rem; }
+    .mini-navbar-preview {
+      background: #ffffff; color: #0b1f3a; border-radius: 11px;
+      padding: 0.6rem 1rem; display: flex; align-items: center; justify-content: space-between;
+      border: 1px solid #cbd5e1;
+    }
+    .mini-navbar-left { display: flex; align-items: center; gap: 0.7rem; }
+    .mini-egg-btn {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: #18222d; border: 1.5px solid #729c5a;
+      display: inline-flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 6px rgba(11, 31, 58, 0.15);
+    }
+    @media (max-width: 980px) { .concepts-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header class="studio-header">
+    <div>
+      <h1>✈️ Gunter Industries LLC — Finalist Showdown: Concept 1 vs. Concept 2 (+ True Stark Aerospace Logotype)</h1>
+      <p>Notice the custom-engineered <strong>Stark / Lockheed Aerospace SVG Wordmark</strong> below: heavy forward-sheared block letters (`-13°` skew), razor-sharp diagonal speed-cuts through the letters, and a flush-aligned `INDUSTRIES` sub-bar with aerospace thrust rules.</p>
+    </div>
+    <span class="badge-olive">✈️ Stark Aerospace Typography</span>
+  </header>
+
+  <main class="concepts-grid">
+
+    <!-- FINALIST 1: Concept 1 (Crowned Summit Egg) + Classic Stark Speed-Cut Logotype -->
+    <article class="concept-card">
+      <div class="concept-stage">
+        <span class="concept-tag">Finalist 1 • Crowned Summit Egg + Stark Speed-Cut Type</span>
+        <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; justify-content:center;">
+          <svg width="265" height="96" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(3, 3) skewX(-13)">
+              <text x="16" y="62" font-family="'Russo One', 'Inter', sans-serif" font-size="60" font-weight="900" letter-spacing="3" fill="#0b1118">GUNTER</text>
+            </g>
+            <g transform="skewX(-13)">
+              <text x="16" y="62" font-family="'Russo One', 'Inter', sans-serif" font-size="60" font-weight="900" letter-spacing="3" fill="#729c5a">GUNTER</text>
+              <line x1="12" y1="35" x2="310" y2="35" stroke="#1c2632" stroke-width="3.2" />
+              <line x1="185" y1="22" x2="310" y2="22" stroke="#1c2632" stroke-width="2.5" />
+            </g>
+            <rect x="6" y="73" width="302" height="2.5" fill="#a8c686" opacity="0.85" />
+            <g transform="skewX(-13)">
+              <text x="23" y="99" font-family="'Inter', sans-serif" font-size="22" font-weight="900" letter-spacing="11.5" fill="#d9e6c9">INDUSTRIES</text>
+            </g>
+            <rect x="2" y="106" width="302" height="2" fill="#729c5a" opacity="0.6" />
+          </svg>
+          <svg width="138" height="138" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="56" r="46" fill="var(--olive-main)" fill-opacity="0.14" stroke="var(--olive-main)" stroke-width="1.5" stroke-opacity="0.45" />
+            <circle cx="60" cy="56" r="36" fill="var(--olive-bright)" fill-opacity="0.18" />
+            <path d="M22 24 L23.8 28.5 L28.5 30.2 L23.8 32 L22 36.5 L20.2 32 L15.5 30.2 L20.2 28.5 Z" fill="#dce8c8" />
+            <path d="M98 22 L99.3 25.5 L103 26.8 L99.3 28 L98 31.5 L96.7 28 L93 26.8 L96.7 25.5 Z" fill="#dce8c8" />
+            <path d="M60 16 C40 16 28 40 28 67 C28 87 42 98 60 98 C78 98 92 87 92 67 C92 40 80 16 60 16 Z" fill="var(--egg-shell)" stroke="#0f172a" stroke-width="4" />
+            <ellipse cx="52" cy="34" rx="6.5" ry="7.5" fill="var(--spot-mid)" />
+            <circle cx="71" cy="40" r="5" fill="var(--spot-dark)" />
+            <ellipse cx="43" cy="56" rx="8" ry="9" fill="var(--spot-dark)" />
+            <ellipse cx="68" cy="64" rx="9.5" ry="11" fill="var(--spot-mid)" />
+            <circle cx="51" cy="80" r="5.5" fill="var(--spot-mid)" />
+            <circle cx="75" cy="83" r="4" fill="var(--spot-dark)" />
+            <polygon points="20,106 46,87 60,96 74,87 100,106" fill="#0f172a" stroke="var(--olive-main)" stroke-width="2.5" />
+            <polygon points="46,87 60,96 60,106 25,106" fill="var(--olive-main)" fill-opacity="0.55" />
+          </svg>
+        </div>
+      </div>
+      <div class="concept-body">
+        <div>
+          <h2>Finalist 1: &ldquo;The Crowned Summit Egg&rdquo; + Stark Speed-Cut Wordmark</h2>
+          <p>Pairs <strong>Concept 1</strong> (the 85% Speckled Egg resting in the 15% summit peak cradle) with the heavy sheared <strong>Stark Aerospace Speed-Cut Logotype</strong> and dual thrust lines.</p>
+        </div>
+        <div class="biz-card-mockup">
+          <div class="biz-card-info">
+            <strong>RYAN D. GUNTER, MD, MPH</strong>
+            <span>Founder &amp; Managing Member &bull; Gunter Industries LLC</span>
+            <small>Pepper&trade; &bull; Salt&trade; &bull; ReferralNet&trade; &bull; gunterindustries.com</small>
+          </div>
+          <svg width="46" height="46" viewBox="12 10 96 102" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="56" r="44" fill="none" stroke="#729c5a" stroke-width="2.5" stroke-opacity="0.55" />
+            <path d="M60 16 C40 16 28 40 28 67 C28 87 42 98 60 98 C78 98 92 87 92 67 C92 40 80 16 60 16 Z" fill="#d9e6c9" stroke="#0f172a" stroke-width="4" />
+            <ellipse cx="52" cy="34" rx="6.5" ry="7.5" fill="#4a6d66" />
+            <circle cx="71" cy="40" r="5" fill="#21353b" />
+            <ellipse cx="43" cy="56" rx="8" ry="9" fill="#21353b" />
+            <ellipse cx="68" cy="64" rx="9.5" ry="11" fill="#4a6d66" />
+            <polygon points="20,106 46,87 60,96 74,87 100,106" fill="#729c5a" stroke="#0f172a" stroke-width="2.5" />
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <!-- FINALIST 2: Concept 2 (Pure Eclipse Halo Egg) + Stark Reverse-Plate Logotype -->
+    <article class="concept-card">
+      <div class="concept-stage">
+        <span class="concept-tag">Finalist 2 • Pure Halo Egg (No Mountain) + Stark Reverse-Bar Type</span>
+        <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; justify-content:center;">
+          <svg width="265" height="96" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(3, 3) skewX(-13)">
+              <text x="16" y="64" font-family="'Russo One', 'Inter', sans-serif" font-size="60" font-weight="900" letter-spacing="3" fill="#0b1118">GUNTER</text>
+            </g>
+            <g transform="skewX(-13)">
+              <text x="16" y="64" font-family="'Russo One', 'Inter', sans-serif" font-size="60" font-weight="900" letter-spacing="3" fill="#d9e6c9">GUNTER</text>
+              <line x1="12" y1="36" x2="310" y2="36" stroke="#1c2632" stroke-width="3.2" />
+              <rect x="18" y="74" width="286" height="28" fill="#729c5a" rx="3" />
+              <text x="29" y="95" font-family="'Inter', sans-serif" font-size="19.5" font-weight="900" letter-spacing="11.2" fill="#0f172a">INDUSTRIES</text>
+            </g>
+          </svg>
+          <svg width="138" height="138" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="50" fill="var(--olive-main)" fill-opacity="0.14" />
+            <circle cx="60" cy="60" r="41" fill="var(--olive-bright)" fill-opacity="0.22" stroke="var(--olive-main)" stroke-width="2" />
+            <path d="M18 32 L20 37 L25 39 L20 41 L18 46 L16 41 L11 39 L16 37 Z" fill="#dce8c8" />
+            <path d="M101 26 L102.5 30 L106.5 31.5 L102.5 33 L101 37 L99.5 33 L95.5 31.5 L99.5 30 Z" fill="#dce8c8" />
+            <path d="M60 15 C39 15 27 41 27 69 C27 90 41 103 60 103 C79 103 93 90 93 69 C93 41 81 15 60 15 Z" fill="var(--egg-shell)" stroke="#0f172a" stroke-width="4" />
+            <ellipse cx="52" cy="34" rx="7" ry="8" fill="var(--spot-mid)" />
+            <circle cx="72" cy="40" r="5.5" fill="var(--spot-dark)" />
+            <ellipse cx="42" cy="58" rx="8.5" ry="9.5" fill="var(--spot-dark)" />
+            <ellipse cx="69" cy="66" rx="10" ry="11.5" fill="var(--spot-mid)" />
+            <circle cx="50" cy="84" r="6" fill="var(--spot-mid)" />
+            <circle cx="74" cy="86" r="4.5" fill="var(--spot-dark)" />
+          </svg>
+        </div>
+      </div>
+      <div class="concept-body">
+        <div>
+          <h2>Finalist 2: &ldquo;The Pure Halo Gunter Egg&rdquo; + Stark Reverse-Plate Wordmark</h2>
+          <p>Pairs <strong>Concept 2</strong> (100% pure Speckled Egg + glowing halo rings, zero mountain) with a high-contrast <strong>Stark Reverse-Plate Logotype</strong> (`GUNTER` in cream-shell with `INDUSTRIES` stamped into a solid Game Boy Olive bar).</p>
+        </div>
+        <div class="biz-card-mockup">
+          <div class="biz-card-info">
+            <strong>RYAN D. GUNTER, MD, MPH</strong>
+            <span>Founder &amp; Managing Member &bull; Gunter Industries LLC</span>
+            <small>Pepper&trade; &bull; Salt&trade; &bull; ReferralNet&trade; &bull; gunterindustries.com</small>
+          </div>
+          <svg width="46" height="46" viewBox="10 10 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="44" fill="none" stroke="#729c5a" stroke-width="2.5" />
+            <path d="M60 15 C39 15 27 41 27 69 C27 90 41 103 60 103 C79 103 93 90 93 69 C93 41 81 15 60 15 Z" fill="#d9e6c9" stroke="#0f172a" stroke-width="4" />
+            <ellipse cx="52" cy="34" rx="7" ry="8" fill="#4a6d66" />
+            <circle cx="72" cy="40" r="5.5" fill="#21353b" />
+            <ellipse cx="42" cy="58" rx="8.5" ry="9.5" fill="#21353b" />
+            <ellipse cx="69" cy="66" rx="10" ry="11.5" fill="#4a6d66" />
+            <circle cx="50" cy="84" r="6" fill="#4a6d66" />
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <!-- HYBRID 1.5 (BEST OF BOTH WORLDS): Responsive Brand System + Aerospace Wing-Chevron -->
+    <article class="concept-card" style="grid-column: 1 / -1; border-color: var(--olive-main);">
+      <div class="concept-stage" style="min-height: 250px;">
+        <span class="concept-tag" style="background:var(--olive-main); color:#0f172a;">💡 Pro Brand Solution: Use Concept 1 on Hero/Cards &amp; Concept 2 for Tiny Icons (Or Hybrid 1.5 Aerospace Wing Cradle)</span>
+        <div style="display:flex; align-items:center; gap:2.75rem; flex-wrap:wrap; justify-content:center;">
+          <svg width="310" height="106" viewBox="0 0 340 116" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(3, 3) skewX(-14)">
+              <text x="18" y="66" font-family="'Russo One', 'Inter', sans-serif" font-size="64" font-weight="900" letter-spacing="3.5" fill="#0b1118">GUNTER</text>
+            </g>
+            <g transform="skewX(-14)">
+              <text x="18" y="66" font-family="'Russo One', 'Inter', sans-serif" font-size="64" font-weight="900" letter-spacing="3.5" fill="#729c5a">GUNTER</text>
+              <line x1="10" y1="38" x2="330" y2="38" stroke="#1c2632" stroke-width="3.5" />
+              <rect x="18" y="83" width="38" height="4" fill="#a8c686" />
+              <text x="66" y="93" font-family="'Inter', sans-serif" font-size="18.5" font-weight="900" letter-spacing="8.5" fill="#d9e6c9">INDUSTRIES</text>
+              <rect x="284" y="83" width="38" height="4" fill="#a8c686" />
+              <rect x="18" y="102" width="304" height="2" fill="#729c5a" opacity="0.65" />
+            </g>
+          </svg>
+          <svg width="148" height="148" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="55" r="46" fill="var(--olive-main)" fill-opacity="0.14" />
+            <circle cx="60" cy="55" r="37" fill="var(--olive-bright)" fill-opacity="0.22" stroke="var(--olive-main)" stroke-width="1.8" />
+            <path d="M18 26 L20 31 L25 33 L20 35 L18 40 L16 35 L11 33 L16 31 Z" fill="#dce8c8" />
+            <path d="M101 22 L102.5 26 L106.5 27.5 L102.5 29 L101 33 L99.5 29 L95.5 27.5 L99.5 26 Z" fill="#dce8c8" />
+            <path d="M60 14 C40 14 28 38 28 65 C28 85 42 96 60 96 C78 96 92 85 92 65 C92 38 80 14 60 14 Z" fill="var(--egg-shell)" stroke="#0f172a" stroke-width="4" />
+            <ellipse cx="52" cy="32" rx="6.5" ry="7.5" fill="var(--spot-mid)" />
+            <circle cx="71" cy="38" r="5" fill="var(--spot-dark)" />
+            <ellipse cx="43" cy="54" rx="8" ry="9" fill="var(--spot-dark)" />
+            <ellipse cx="68" cy="62" rx="9.5" ry="11" fill="var(--spot-mid)" />
+            <circle cx="51" cy="78" r="5.5" fill="var(--spot-mid)" />
+            <circle cx="74" cy="80" r="4" fill="var(--spot-dark)" />
+            <path d="M24 108 L60 95 L96 108 L60 101 Z" fill="#a8c686" />
+          </svg>
+        </div>
+      </div>
+      <div class="concept-body">
+        <h2>Why You Don&rsquo;t Have to Choose Just One (How Apple, Nike &amp; Stark Industries Do It):</h2>
+        <p>In professional brand systems, companies use a <strong>2-Scale Responsive Mark</strong>:
+          <br />&bull; <strong>Primary Crest (Concept 1 or Hybrid 1.5 with the subtle Summit Cradle + Stark Aerospace Wordmark):</strong> Used on the <code>GunterIndustries.com</code> Hero Banner, your Pepper PC Splash Screen, and the back of your Business Card where the mountain-summit lore shines.
+          <br />&bull; <strong>Micro Icon (Concept 2 — Pure Speckled Halo Egg):</strong> Used at <code>16px–38px</code> for browser tab favicons, the small clickable Easter-Egg button in the top-left corner of <code>RyanGunterMD.com</code>, and mobile app icons where zero mountain means maximum clarity!
+        </p>
+      </div>
+    </article>
+
+  </main>
+</body>
+</html>
+
+
+
