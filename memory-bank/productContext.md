@@ -1,4 +1,8 @@
-# Product Context — GunterIndustries.com (`c:\code\gunterindustries-com`)
+# Product Context — GunterIndustriesLLC.com (`c:\code\gunterindustries-com`)
 
-- **Target Buyers:** Independent surgical practices, multi-specialty physician groups, and physician marketing liaisons in Greater Houston and nationwide.
-- **Core Value Proposition:** Physician-engineered tools that eliminate locked-down hospital EHR typing friction in `<1s` (**Pepper™**), protect `$50k–$70k+/yr` in earned wRVUs from downcoding and billing-office clawbacks, replace blind liaison lunches with Empirical Bayesian causal ROI (**Salt™**), and verify specialist insurance coverage across `12,787+` clinicians (**ReferralNet™**).
+- **Target Visitors:** Practicing physicians, surgical groups, practice managers, office referral coordinators, and hospital compliance officers in Greater Houston and nationwide.
+- **Core Value Proposition ("By Physicians, For Physicians"):**
+  1. **🕸️ ReferralNet™ (`100% Free Forever for Physician Offices`):** Invites doctors and practice managers to designate and register their office's **Referral Specialist / Coordinator** for free access to verify in-network specialists (`71,700+` Houston clinicians, `13,950+` primary-source board badges, `1,040,000+` plan links across `23` carrier pipelines). Monetized strictly via insurance carrier ghost-network directory audits—never by charging doctors.
+  2. **🌶️ Pepper™ Clinical (`Invite-Only Founding Physician Beta — Limited to 25 Spots`, Zero Public Dollar Price Tag):** Instant `<1s` hospital/clinic EHR note entry via an encrypted plug-and-play USB hardware receiver (zero hospital software installs), powered by our flagship **Carbon** clinical AI brain with Stoplight Modifier Coaching and Monthly wRVU Billing Reconciliation.
+  3. **🧂 Salt™ (`Coming Soon: Physician Liaison CRM`):** Listed strictly as a 1-line unpriced "Coming Soon" badge so there is zero overpromising or price negotiation over future features.
+- **Communication & IP Protection Law:** Written in clear, everyday healthcare language for doctors, practice managers, and compliance officers, excluding all reverse-engineerable hardware chip names, clipboard protocols, scraper algorithms, and statistical formulas.

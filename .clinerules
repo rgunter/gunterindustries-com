@@ -34,8 +34,10 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
      6. `memory-bank/productContext.md` (User problems, clinical/business value & personas)
      7. `memory-bank/projectbrief.md` (Executive mission & scope boundaries)
      8. `memory-bank/techContext.md` (Tech stack, hosting, APIs & security boundaries)
-4. **Zero-Command Auto-Resume & Multi-Window Parallel Planning Workflow (Token-Efficient):**
+4. **Zero-Command Auto-Resume, Proactive Dependency Handoff & Multi-Window Parallel Planning (Token-Efficient):**
    - **Auto-Resume on Turn 1 of Any Product Window:** If a brand-new task starts in any product folder (`Pepper`, `ReferralNet`, `ryanguntermd-com`, `gunterindustries-com`) and Dr. Gunter immediately asks a question or proposes a plan without typing `/rdresume`, your VERY FIRST tool call MUST batch-read that folder's `memory-bank/activeContext.md` AND `c:\code\Gunter-Industries\memory-bank\activeContext.md` alongside any needed source files.
+   - **Proactive Cross-Project Dependency Stop & Handoff (CRITICAL):** While working inside any individual product window, continuously check `c:\code\Gunter-Industries\memory-bank\activeContext.md`. Whenever finishing a step either **(a) unlocks a downstream sibling project** (e.g., `[R]` exporting the 30-plan widget unlocks `[W]` `RyanGunterMD.com`) OR **(b) hits an upstream/external blocker** (e.g., finishing all local code & `deploy-*.ps1` before `[HQ]` Mercury ACH / GCP billing clears), you MUST explicitly announce a **`🟢 Dependency Unlocked`** or **`🛑 Dependency Stop`** alert in chat, update the sibling block's status in `c:\code\Gunter-Industries\memory-bank\activeContext.md` on `/rdcompact`, and offer to automatically pop open the newly unlocked sibling project window (`code -n "c:\code\<Folder>" "c:\code\<Folder>\memory-bank\activeContext.md"`).
+   - **Cross-Folder Routing & Sync Law (Never Strand Info in the Wrong Folder — CRITICAL):** Whenever Dr. Gunter discusses, decides on, or mentions *any* action item, feature, bug, workflow, or strategy that belongs to another product folder (or to Master HQ) while working inside a different folder's window, you MUST automatically write and sync that information directly into the target folder's `PRD.md` and `memory-bank/` (`activeContext.md` / `progress.md` / `productContext.md`)—as well as `c:\code\Gunter-Industries\PRD.md` and `memory-bank/`—before or during `/rdcompact`, so no idea, action point, or decision is ever misplaced or forgotten across windows.
    - **On-Demand Only for Heavy Docs:** Only read `PRD.md`, `c4Architecture.md`, `systemPatterns.md`, `productContext.md`, `projectbrief.md`, or `techContext.md` when planning architecture, cross-product integration, cloud BAA, or commercial licensing.
 5. **Trust Disk Over Docs & Zero-Waste Tool Calls:**
    - Always read target source files on disk before editing.
@@ -81,13 +83,14 @@ When I type `/rdresume`, treat it as:
    Then recommend the top 1–2 parallel project tracks for today and ask for confirmation. As soon as I confirm, automatically pop open their preset VS Code windows using `code -n \"c:\code\<Folder>\" \"c:\code\<Folder>\memory-bank\activeContext.md\"` so I can plan in Window B while Window A runs Act Mode with isolated token budgets.
 3. If we are inside a **specific Product Window** (`Pepper`, `ReferralNet`, `ryanguntermd-com`, or `gunterindustries-com`): Give a 3-bullet plain-English recap of that product + its role in the active Master HQ sprint/dependency chain, and ask if you should start on **Step 1** of that product's Immediate Next Steps."
 
-### `/rdcompact` (Collision-Free Save State Across Active Product & Master HQ)
+### `/rdcompact` (Collision-Free Save State & Dependency Handoff Across Active Product & Master HQ)
 When I type `/rdcompact`, treat it as:
 "We are at a good stopping point. In a batched turn of `editor` calls:
 1. Update the active product folder's `memory-bank/progress.md` and overwrite its `memory-bank/activeContext.md` (strictly capped at `<= 35 lines`: Current Focus, Just Completed, Active Issues/Blockers, Immediate Next Steps with exact file paths).
-2. Update `c:\code\Gunter-Industries\memory-bank\progress.md` with the executive milestone and use a targeted `editor` replacement on ONLY that product's dedicated section (`## [P]`, `## [R]`, `## [W]`, `## [G]`, or `## [HQ]`) inside `c:\code\Gunter-Industries\memory-bank\activeContext.md` (`<= 35 lines` total) so parallel windows running `/rdcompact` never overwrite each other.
-3. Only update `systemPatterns.md` or `c4Architecture.md` if permanent architectural patterns changed.
-4. Reply briefly confirming both the Product and Master Memory Banks are saved and I am clear to click **New Task (+)**."
+2. Update `c:\code\Gunter-Industries\memory-bank\progress.md` with the executive milestone and use a targeted `editor` replacement on ONLY that product's dedicated section (`## [P]`, `## [R]`, `## [W]`, `## [G]`, or `## [HQ]`) — plus flipping any downstream sibling section from `🟡 Tier 2` to `🟢 Tier 1 Ready` if this milestone just unlocked it — inside `c:\code\Gunter-Industries\memory-bank\activeContext.md` (`<= 35 lines` total) so parallel windows running `/rdcompact` never overwrite each other.
+3. **Cross-Folder Routing Check:** If any action point, feature, workflow, or strategic decision was discussed during this session that belongs to a different product folder (or Master HQ), automatically sync it into that target folder's `PRD.md` and `memory-bank/` right now so nothing is stranded in the wrong folder.
+4. Only update `systemPatterns.md` or `c4Architecture.md` if permanent architectural patterns changed.
+5. Reply briefly confirming both the Product and Master Memory Banks are saved, state whether this milestone unlocked another project or reached a blocker, offer to pop open the next recommended project window (`code -n ...`), and confirm I am clear to click **New Task (+)**."
 
 ### `/rdgit` (Commit & Push Active Product Repo)
 When I type `/rdgit`, treat it as:

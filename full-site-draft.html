@@ -1,26 +1,34 @@
 <!DOCTYPE html>
 <!--
   ==============================================================================
-  GunterIndustries.com — Official Corporate & B2B Product Showcase
+  GunterIndustriesLLC.com — Official Corporate & Physician Product Showcase
   ==============================================================================
   WHAT THIS FILE DOES:
-  - Serves as the official commercial storefront for Gunter Industries LLC
-    (Texas SOS File #6000058198), showcasing its closed-loop healthcare hardware,
-    clinical AI, empirical Bayesian liaison analytics, and verified insurance
-    routing ecosystem (Pepper™, Salt™, and ReferralNet™).
-  - Implements Gunter Industries' 2-Scale Responsive Brand System in the locked
-    Game Boy Olive & Dark Aerospace Slate palette:
-      - Micro Scale (Favicon & Compact Navbar Badge): Concept 2 (Pure Halo Egg)
-      - Hero / Crest Scale: Concept 1 (Crowned Summit Egg) + Stark Aerospace
-        Speed-Cut & Reverse-Plate Logotype.
+  - Serves as the full commercial storefront draft for Gunter Industries LLC
+    (Texas SOS File #6000058198), written in plain, high-trust language for
+    practicing physicians, practice managers, and hospital compliance officers.
+  - Focuses 100% on our two active products:
+      1. ReferralNet™ (100% Free Forever for Physician Offices): Invites doctors
+         and practice managers to designate and register their office's Referral
+         Specialist / Coordinator to verify insurance and ground-truth Greater
+         Houston's specialist directory (71,700+ clinicians, 13,950+ verified
+         board badges, 1,040,000+ plan links).
+      2. Pepper™ Clinical (Invite-Only Founding Physician Beta — Limited to 25
+         Physicians, zero public dollar price tag): Instant hospital EHR note
+         entry via encrypted USB hardware receiver, Stoplight billing/modifier
+         coaching, and monthly wRVU billing reconciliation.
+  - Positions Salt™ strictly as a 1-line "Coming Soon: Physician Liaison CRM"
+    badge with zero feature promises and zero pricing.
+  - Protects Gunter Industries IP and trade secrets by excluding reverse-
+    engineerable chip models, clipboard protocols, and statistical formulas.
   ==============================================================================
 -->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gunter Industries LLC | Pepper™ Clinical AI, Salt™ Bayesian CRM &amp; ReferralNet™</title>
-  <meta name="description" content="Gunter Industries LLC engineers physician-first clinical hardware, zero-trust healthcare AI (Pepper™), Empirical Bayesian physician liaison analytics (Salt™), and carrier-verified specialist routing (ReferralNet™)." />
+  <title>Gunter Industries LLC | Pepper™ Clinical Charting &amp; ReferralNet™ Specialist Verification</title>
+  <meta name="description" content="Built by physicians, for physicians. Gunter Industries LLC builds Pepper™ (instant hospital EHR charting &amp; fair-pay modifier defense) and ReferralNet™ (100% free specialist &amp; insurance verification for medical offices)." />
   <link rel="canonical" href="https://www.gunterindustriesllc.com/" />
 
   <!-- Micro Scale Favicon: Concept 2 (Pure Halo Speckled Egg) -->
@@ -33,20 +41,8 @@
     "@id": "https://www.gunterindustriesllc.com/#organization",
     "name": "Gunter Industries LLC",
     "url": "https://www.gunterindustriesllc.com/",
-    "founder": { "@type": "Person", "name": "Ryan D. Gunter, MD, MPH", "url": "https://www.ryanguntermd.com/" },
-    "description": "Physician-engineered clinical AI hardware bridges (Pepper™), Empirical Bayesian physician liaison analytics (Salt™), and carrier-verified specialist routing platforms (ReferralNet™).",
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "SoftwareApplication", "name": "Pepper™ Clinical AI & Zero-Trust USB/BLE EHR Bridge", "applicationCategory": "HealthApplication" },
-        "price": "199.00", "priceCurrency": "USD"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "SoftwareApplication", "name": "Pepper™ + Salt™ Empirical Bayesian Practice Growth Suite", "applicationCategory": "BusinessApplication" },
-        "price": "299.00", "priceCurrency": "USD"
-      }
-    ]
+    "founder": { "@type": "Person", "name": "Ryan D. Gunter, MD, MPH", "url": "https://ryanguntermd.com/" },
+    "description": "Physician-founded healthcare technology company building Pepper™ (instant hospital EHR charting & fair-pay modifier defense) and ReferralNet™ (100% free specialist & insurance verification for physician offices)."
   }
   </script>
 
@@ -101,16 +97,22 @@
     .section-header { text-align: center; max-width: 780px; margin: 0 auto 3.25rem; }
     .section-header h2 { font-size: clamp(1.85rem, 3vw, 2.5rem); font-weight: 900; color: var(--white); letter-spacing: -0.02em; margin-bottom: 0.75rem; }
     .section-header p { font-size: 1.05rem; color: var(--slate-400); }
-    .products-grid, .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
-    .product-card, .price-card { background: var(--slate-850); border: 1px solid var(--slate-700); border-radius: var(--radius-lg); padding: 2.1rem 1.85rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28); }
+    .products-grid, .pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .product-card, .price-card { background: var(--slate-850); border: 1px solid var(--slate-700); border-radius: var(--radius-lg); padding: 2.25rem 2rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28); }
     .product-card { border-top: 4px solid var(--olive-main); }
     .price-card.featured { border: 2px solid var(--olive-bright); box-shadow: 0 0 36px rgba(114, 156, 90, 0.2); }
     .product-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 700; color: var(--olive-bright); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.45rem; display: block; }
-    .product-card h3, .price-card h3 { font-size: 1.45rem; font-weight: 900; color: var(--white); margin-bottom: 0.65rem; }
-    .product-card p { font-size: 0.95rem; color: #cbd5e1; margin-bottom: 1.25rem; }
-    .feature-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 1.5rem; }
-    .feature-list li { font-size: 0.9rem; color: var(--slate-200); padding-left: 1.35rem; position: relative; line-height: 1.45; }
+    .product-card h3, .price-card h3 { font-size: 1.5rem; font-weight: 900; color: var(--white); margin-bottom: 0.65rem; }
+    .product-card p { font-size: 0.96rem; color: #cbd5e1; margin-bottom: 1.25rem; }
+    .feature-list { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1.5rem; }
+    .feature-list li { font-size: 0.92rem; color: var(--slate-200); padding-left: 1.35rem; position: relative; line-height: 1.48; }
     .feature-list li::before { content: "▸"; color: var(--olive-bright); font-weight: 900; position: absolute; left: 0; }
+    .coordinator-form-box { background: var(--slate-900); border: 1.5px solid var(--olive-main); border-radius: 14px; padding: 1.35rem; margin-top: 0.5rem; }
+    .coordinator-form-box h4 { color: var(--white); font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.75rem; }
+    .form-input { width: 100%; padding: 0.7rem 0.9rem; border-radius: 8px; border: 1px solid var(--slate-700); background: var(--slate-950); color: var(--white); font-size: 0.88rem; font-family: inherit; }
+    .form-input:focus { outline: none; border-color: var(--olive-bright); }
+    .salt-banner { margin-top: 2rem; background: rgba(23, 34, 47, 0.75); border: 1px dashed var(--slate-700); border-radius: 14px; padding: 1.1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     .roi-box { background: var(--slate-850); border: 2px solid var(--olive-main); border-radius: 20px; padding: 2.5rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; }
     .slider-group { margin-bottom: 1.35rem; }
     .slider-group label { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.92rem; color: var(--white); margin-bottom: 0.45rem; }
@@ -121,11 +123,11 @@
     .ciso-card { background: var(--slate-850); border: 1px solid var(--slate-700); border-radius: var(--radius-md); padding: 1.5rem; }
     .ciso-card h4 { color: var(--olive-bright); font-size: 1rem; font-weight: 800; margin-bottom: 0.5rem; }
     .ciso-card p { font-size: 0.88rem; color: #cbd5e1; }
-    .price-amount { font-size: 2.5rem; font-weight: 900; color: var(--white); margin: 0.65rem 0; }
-    .price-amount span { font-size: 0.95rem; font-weight: 600; color: var(--slate-400); }
+    .price-amount { font-size: 1.9rem; font-weight: 900; color: var(--white); margin: 0.65rem 0; }
+    .price-amount span { font-size: 0.92rem; font-weight: 600; color: var(--slate-400); display: block; margin-top: 0.2rem; }
     .site-footer { background: var(--slate-950); border-top: 1px solid var(--slate-800); padding: 3.5rem 1.5rem; color: var(--slate-400); font-size: 0.88rem; }
     .footer-inner { max-width: 1220px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem; }
-    @media (max-width: 980px) { .hero-inner, .products-grid, .roi-box, .ciso-grid, .pricing-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+    @media (max-width: 980px) { .hero-inner, .products-grid, .roi-box, .ciso-grid, .pricing-grid, .form-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
   </style>
 </head>
 <body>
@@ -146,17 +148,17 @@
         </svg>
         <div>
           <span style="font-family:'Russo One',sans-serif; font-style:italic; font-size:1.18rem; letter-spacing:0.04em; color:var(--egg-shell); display:block; line-height:1.1;">GUNTER <span style="color:var(--olive-bright);">INDUSTRIES</span></span>
-          <span style="font-size:0.72rem; font-weight:700; color:var(--slate-400); letter-spacing:0.06em; text-transform:uppercase;">Clinical AI &bull; Hardware &bull; Bayesian Analytics</span>
+          <span style="font-size:0.72rem; font-weight:700; color:var(--slate-400); letter-spacing:0.06em; text-transform:uppercase;">By Physicians, For Physicians</span>
         </div>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#products">Products (Pepper™ / Salt™ / ReferralNet™)</a>
-        <a href="#roi-calculator">wRVU ROI Calculator</a>
-        <a href="#security">CISO Zero-Trust Security</a>
-        <a href="#pricing">Pricing &amp; Licensing</a>
+        <a href="#referralnet">ReferralNet™ (100% Free for Offices)</a>
+        <a href="#pepper">Pepper™ Clinical Charting</a>
+        <a href="#roi-calculator">Practice Pay Calculator</a>
+        <a href="#security">HIPAA &amp; Hospital Compliance</a>
       </nav>
       <div style="display:flex; align-items:center; gap:0.65rem;">
-        <a href="https://www.ryanguntermd.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.65rem 1.1rem; font-size:0.84rem;">Founder: Ryan Gunter, MD</a>
+        <a href="https://ryanguntermd.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.65rem 1.1rem; font-size:0.84rem;">Founder: Ryan Gunter, MD</a>
       </div>
     </div>
   </header>
@@ -164,14 +166,14 @@
   <section class="hero">
     <div class="hero-inner">
       <div>
-        <span class="eyebrow-pill">🥚 Physician-Engineered Clinical Defense &amp; Practice Growth</span>
-        <h1>Hardware-Accelerated Clinical Charting &amp; <span>Bayesian Practice Growth.</span></h1>
+        <span class="eyebrow-pill">🥚 Built by a Practicing Surgeon for Medical Offices</span>
+        <h1>Leave the Hospital on Time. Get Paid for Your Work. <span>Verify Referrals in Seconds.</span></h1>
         <p class="hero-lead">
-          Built by a double board-certified surgeon to eliminate locked-down hospital EHR typing friction in <strong>&lt;1 second</strong>, defend fair reimbursement against obscure modifier clawbacks, and replace blind liaison outreach with causal mathematical proof.
+          We build practical tools for physicians and practice managers: <strong>ReferralNet&trade;</strong> (our 100% free specialist and insurance lookup network powered by your office's referral coordinator) and <strong>Pepper&trade;</strong> (our plug-and-play USB receiver that enters finished notes into any hospital computer in under a second).
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:0.9rem;">
-          <a href="#products" class="btn btn-olive">Explore Pepper™, Salt™ &amp; ReferralNet™</a>
-          <a href="#roi-calculator" class="btn btn-outline">Calculate Practice wRVU ROI</a>
+          <a href="#referralnet" class="btn btn-olive">Register Your Office Referral Coordinator (Free)</a>
+          <a href="#pepper" class="btn btn-outline">Pepper&trade; Founding Physician Beta (25 Spots)</a>
         </div>
       </div>
 
@@ -206,9 +208,9 @@
           </svg>
         </div>
         <div class="hero-crest-caption">
-          <span>AES-256-CTR + HMAC-SHA256</span>
-          <span>&lt;1.0s EHR TURBO PASTE</span>
-          <span>ZERO PHI AT REST</span>
+          <span>ZERO HOSPITAL IT INSTALLS</span>
+          <span>&lt;1 SECOND EHR ENTRY</span>
+          <span>100% HIPAA COMPLIANT</span>
         </div>
       </div>
     </div>
@@ -217,55 +219,76 @@
   <section id="products" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow-pill">The Closed-Loop Practice Flywheel</span>
-        <h2>Three Products. One Unfair Advantage.</h2>
-        <p>From patient insurance verification to &lt;1-second clinical charting, fair-pay modifier defense, and Bayesian referral outreach.</p>
+        <span class="eyebrow-pill">Practical Tools for Doctors &amp; Practice Staff</span>
+        <h2>Two Flagship Tools Built for Daily Clinic &amp; OR Life</h2>
+        <p>Whether you want to register your office's referral coordinator for our free specialist verification network today or request an invitation to our Founding Physician Beta for Pepper&trade;, everything we build is designed by physicians.</p>
       </div>
+
       <div class="products-grid">
-        <article class="product-card">
+        <article id="referralnet" class="product-card" style="border-top-color:var(--olive-bright);">
           <div>
-            <span class="product-tag">01 // Hardware + Clinical AI</span>
-            <h3>🌶️ Pepper&trade;</h3>
-            <p>Zero-Trust ESP32-S3 USB/BLE Hardware Dongle + Principle-Based Clinical AI that types or pastes richly formatted notes into any locked-down hospital PC in under 1 second.</p>
-            <ul class="feature-list">
-              <li><strong>&lt;1s Universal EHR Bridge:</strong> Instant Rich-Text (`RTF`/`CF_HTML`) &amp; Citrix/Epic/Meditech Plain-Text Turbo Paste + 1-Tap Multi-Box Op Note Section Stepper.</li>
-              <li><strong>4-Pause Stoplight Phone HUD:</strong> Real-time `🟢 / 🟡 / 🔴` AMA Level 4/5 MDM &amp; Modifier coaching (`-25`, `-57`, `-24`, `-95`, `-22`, `+G2211`) before you leave the room.</li>
-              <li><strong>Monthly Billing Office Clawback Auditor:</strong> Automatically reconciles employer wRVU statements and flags stripped modifiers with ready-to-send appeal citations.</li>
-              <li><strong>Automated Recall &amp; Productivity Radar:</strong> Built-in USMSTF/NCCN Colonoscopy &amp; Pathology Recall tracker + Holiday/PTO-adjusted statistical control bands.</li>
-            </ul>
-          </div>
-          <a href="#pricing" class="btn btn-outline" style="width:100%;">View Pepper&trade; Core Tier ($199/mo)</a>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <span class="product-tag">02 // Empirical Bayesian Liaison CRM</span>
-            <h3>🧂 Salt&trade;</h3>
-            <p>Companion physician-liaison intelligence engine powered automatically by de-identified encounter telemetry (`PT-XXXXXXXXXX`) from Pepper&trade;.</p>
-            <ul class="feature-list">
-              <li><strong>8-Factor Outreach Winnability Engine:</strong> Ranks referring doctors by Open Group Size, Pool Leakage, GI/OBGYN Feeder Power, US Census ZCTA Growth, and 5-Mile Competition while dimming `🔒 SILOED SYSTEM` clinics.</li>
-              <li><strong>4-Part Bayesian Causal Attribution:</strong> Separates true liaison marketing lift from natural `📉 REGRESSION TO MEAN`, modeling Hawkes decay half-life ($t_{1/2}$) and multi-touch dose-response.</li>
-              <li><strong>Surgeon vs. Liaison Opportunity-Cost ROI:</strong> Prices surgeon outreach time at `6.0 wRVU/hr` vs. liaison time at `0.5 wRVU/hr` so you only attend high-yield meetings.</li>
-              <li><strong>1-Click Corridor Route Optimizer:</strong> Clusters high-yield targets into geographic drive corridors and pushes time-blocked routes straight to Google Calendar.</li>
-            </ul>
-          </div>
-          <a href="#pricing" class="btn btn-olive" style="width:100%;">View Pepper&trade; + Salt&trade; Suite ($299/mo)</a>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <span class="product-tag">03 // Verified Specialist &amp; Carrier Network</span>
+            <span class="product-tag">100% Free Forever for Physician Practices</span>
             <h3>🕸️ ReferralNet&trade;</h3>
-            <p>Carrier-verified insurance plan and board-certified specialist routing engine indexing <strong>12,787+</strong> verified clinicians across Greater Houston.</p>
+            <p>
+              Insurance directories are full of errors, forcing your staff to waste hours confirming whether a specialist actually takes a patient's plan. <strong>ReferralNet&trade; is completely free for physician offices</strong> and gives your referral coordinator instant, reliable answers.
+            </p>
             <ul class="feature-list">
-              <li><strong>Carrier MRF &amp; FHIR R4 Plan Verification:</strong> Eliminates ghost networks by cross-referencing CMS Machine-Readable Files, Medicare Advantage, Tricare, and commercial plans.</li>
-              <li><strong>Primary-Source Board Verification:</strong> Automated TMB, ABMS/ABS/ABCRS, and Fellowship Council credential indexing.</li>
-              <li><strong>OSRM Spatial Drive-Time &amp; `🗺️ Mini-Map Mode`:</strong> Plots primary, 2nd, and 3rd specialist offices within exact patient drive-time limits.</li>
-              <li><strong>Market-Penetration `🤝 % Trust` Score:</strong> Calibrates peer referral reputation by local `(Specialty × Market Corridor)` penetration.</li>
+              <li><strong>71,700+ Greater Houston Clinicians:</strong> Cross-checks over <strong>1,040,000+ active insurance plan links</strong> across 23 major commercial, Medicare Advantage, and Medicaid carriers.</li>
+              <li><strong>13,950+ Verified Board Certifications:</strong> Confirms primary-source Texas Medical Board and specialty board credentials alongside federal exclusion checks.</li>
+              <li><strong>Real Drive-Time Proximity:</strong> Finds in-network specialists closest to your patient's home or work neighborhood.</li>
+              <li><strong>Ground-Truthed by Office Referral Specialists:</strong> Doctors never pay for ReferralNet&trade;. When you designate your office's referral specialist, their daily verification feedback keeps the directory accurate for every practice in the community.</li>
+            </ul>
+
+            <div class="coordinator-form-box">
+              <h4>Designate Your Office's Referral Specialist (Free Access)</h4>
+              <p style="font-size:0.84rem; color:var(--slate-400); margin-bottom:0.5rem;">
+                Physicians and practice managers can register their designated referral coordinator below for free practice access.
+              </p>
+              <form onsubmit="submitCoordinatorSignup(event)">
+                <div class="form-grid">
+                  <input type="text" id="rnDoctorName" class="form-input" placeholder="Physician or Practice Name *" required />
+                  <input type="text" id="rnCoordName" class="form-input" placeholder="Referral Specialist's Name *" required />
+                  <input type="email" id="rnCoordEmail" class="form-input" placeholder="Referral Specialist's Work Email *" required />
+                  <input type="text" id="rnSpecialty" class="form-input" placeholder="Specialty &amp; City (e.g., Houston)" />
+                </div>
+                <button type="submit" class="btn btn-olive" style="width:100%; margin-top:0.85rem;">Register Our Referral Specialist (100% Free)</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <article id="pepper" class="product-card">
+          <div>
+            <span class="product-tag">Invite-Only Founding Physician Beta &bull; Limited to 25 Spots</span>
+            <h3>🌶️ Pepper&trade; Clinical</h3>
+            <p>
+              Hospital computers lock out helpful software, forcing doctors to type notes manually or copy-and-paste through slow remote desktops. <strong>Pepper&trade;</strong> pairs your smartphone with a pocket-sized encrypted USB receiver that enters finished notes straight into any hospital workstation in under a second.
+            </p>
+            <ul class="feature-list">
+              <li><strong>Works on Any Hospital or Clinic PC (Zero IT Setup):</strong> Plug the encrypted Pepper&trade; USB receiver into any computer running Epic, Meditech, Cerner, or Citrix. It works immediately like a standard keyboard—no software or drivers to install.</li>
+              <li><strong>Mobile Voice &amp; Screen-Capture Charting:</strong> Dictate a quick summary or capture clinical context on your phone. Our flagship clinical AI structures your full Clinic, Consult, or Operative Note automatically.</li>
+              <li><strong>1-Tap Multi-Box EHR Stepper:</strong> Steps cleanly from field to field inside multi-box operative note and hospital templates with a single tap.</li>
+              <li><strong>Simple "Stoplight" Billing &amp; Modifier Coach:</strong> Before you close a chart, a Green / Yellow / Red check on your phone highlights missing details needed to support complex visits and fair-pay surgical modifiers.</li>
+              <li><strong>Monthly Paycheck &amp; wRVU Reconciliation:</strong> Helps you and your practice manager compare logged procedures against monthly billing summaries so earned modifiers aren't accidentally stripped.</li>
             </ul>
           </div>
-          <a href="#pricing" class="btn btn-outline" style="width:100%;">View Enterprise Practice Integration</a>
+          <div>
+            <div style="background:var(--slate-900); border:1px solid var(--slate-700); border-radius:12px; padding:1rem 1.15rem; margin-bottom:1rem; font-size:0.86rem; color:var(--slate-200);">
+              <strong style="color:var(--olive-bright); display:block; margin-bottom:0.2rem;">🔒 Private Founding Physician Cohort (First 25 Physicians)</strong>
+              Currently rolling out by invitation to our initial 25 Founding Physicians (includes a 30-day pilot, encrypted USB receiver, and locked-in Founding Beta rate).
+            </div>
+            <a href="#enrollment" class="btn btn-outline" style="width:100%;">Request Founding Physician Beta Invitation</a>
+          </div>
         </article>
+      </div>
+
+      <div class="salt-banner" aria-label="Salt Coming Soon Teaser">
+        <div>
+          <span class="product-tag" style="margin-bottom:0.15rem;">In Future Development</span>
+          <strong style="color:var(--white); font-size:1.05rem;">🧂 Salt&trade; &mdash; Physician Liaison CRM</strong>
+          <span style="color:var(--slate-400); font-size:0.92rem; margin-left:0.4rem;">Coming soon for medical practices and physician outreach teams.</span>
+        </div>
+        <span style="font-family:'JetBrains Mono',monospace; font-size:0.78rem; font-weight:700; color:var(--olive-bright); background:var(--olive-glow); border:1px solid var(--olive-main); padding:0.35rem 0.85rem; border-radius:999px;">COMING SOON</span>
       </div>
     </div>
   </section>
@@ -273,35 +296,35 @@
   <section id="roi-calculator" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow-pill">Surpass Your wRVU Bonus Trigger</span>
-        <h2>Interactive Practice ROI Calculator</h2>
-        <p>Model the annual financial impact of legitimate AMA/CMS modifier defense (`-25`, `-57`, `-24`, `-22`, `+G2211`, Level 4/5 MDM) and &lt;1s EHR charting.</p>
+        <span class="eyebrow-pill">Protect the Pay You Already Earn</span>
+        <h2>Practice Pay &amp; Charting Time Calculator</h2>
+        <p>See how much annual compensation and evening charting time Pepper&trade; protects when your documentation properly supports your visit complexity and earned surgical modifiers.</p>
       </div>
       <div class="roi-box">
         <div>
           <div class="slider-group">
-            <label><span>Weekly Clinic &amp; Consult Encounters:</span> <span id="lblEncounters" style="color:var(--olive-bright);">45 visits/wk</span></label>
+            <label><span>Weekly Clinic &amp; Consult Visits:</span> <span id="lblEncounters" style="color:var(--olive-bright);">45 visits/wk</span></label>
             <input type="range" id="rngEncounters" min="15" max="100" step="5" value="45" oninput="updateRoi()" />
           </div>
           <div class="slider-group">
-            <label><span>Your Contract Conversion Factor ($ / wRVU):</span> <span id="lblRate" style="color:var(--olive-bright);">$65 / wRVU</span></label>
+            <label><span>Your Contract Rate ($ / wRVU):</span> <span id="lblRate" style="color:var(--olive-bright);">$65 / wRVU</span></label>
             <input type="range" id="rngRate" min="40" max="110" step="1" value="65" oninput="updateRoi()" />
           </div>
           <div class="slider-group">
-            <label><span>Working Weeks Per Year (Excluding PTO):</span> <span id="lblWeeks" style="color:var(--olive-bright);">46 weeks/yr</span></label>
+            <label><span>Working Weeks Per Year (Excluding Vacation):</span> <span id="lblWeeks" style="color:var(--olive-bright);">46 weeks/yr</span></label>
             <input type="range" id="rngWeeks" min="36" max="50" step="1" value="46" oninput="updateRoi()" />
           </div>
           <p style="font-size:0.84rem; color:var(--slate-400);">
-            *Based on empirical field benchmarks averaging <strong>+0.52 protected wRVU per encounter</strong> from legitimate Level 3&rarr;4/5 MDM documentation, global-period escape modifiers (`-24`/`-57`), and monthly billing-office clawback recovery.
+            *Based on conservative physician benchmarks averaging <strong>+0.52 protected wRVU per encounter</strong> from complete Level 4/5 visit documentation, global-period modifiers, and monthly billing statement reconciliation.
           </p>
         </div>
         <div class="roi-results">
           <span style="font-size:0.82rem; font-weight:800; text-transform:uppercase; letter-spacing:0.07em; color:var(--slate-400);">Estimated Annual Protected Compensation</span>
           <div class="roi-big-num" id="outDollars">+$70,038 / yr</div>
           <div style="font-size:1.05rem; font-weight:700; color:var(--egg-shell); margin-bottom:1.1rem;" id="outWrvu">+1,077 Protected wRVUs / yr</div>
-          <div style="padding-top:1rem; border-top:1px solid var(--slate-700); display:flex; justify-content:space-around; font-size:0.88rem;">
-            <span>⏱️ <strong id="outHours" style="color:var(--olive-bright);">310 hrs/yr</strong> Charting Saved</span>
-            <span>📈 <strong id="outMultiple" style="color:var(--olive-bright);">29x</strong> Return on $199/mo</span>
+          <div style="padding-top:1rem; border-top:1px solid var(--slate-700); display:flex; justify-content:space-around; flex-wrap:wrap; gap:0.5rem; font-size:0.88rem;">
+            <span>⏱️ <strong id="outHours" style="color:var(--olive-bright);">310 hrs/yr</strong> Evening Charting Saved</span>
+            <span>✅ <strong style="color:var(--olive-bright);">1&ndash;2 Visits/Mo</strong> Covers Full Membership</span>
           </div>
         </div>
       </div>
@@ -311,86 +334,73 @@
   <section id="security" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow-pill">Hospital CISO &amp; HIPAA Defense-in-Depth</span>
-        <h2>Zero-Trust Hardware &amp; Cloud Security</h2>
-        <p>Engineered from the silicon up so hospital workstations require zero IT driver installs and analytics sheets store zero patient PHI at rest.</p>
+        <span class="eyebrow-pill">Built for Hospital Compliance Officers &amp; Practice Managers</span>
+        <h2>Hospital-Safe Privacy &amp; Zero-Install Architecture</h2>
+        <p>Designed from day one to satisfy strict hospital compliance standards without requiring hospital IT tickets, workstation software installs, or long-term patient data storage.</p>
       </div>
       <div class="ciso-grid">
         <div class="ciso-card">
-          <h4>1. AES-256-CTR + HMAC-SHA256 BLE</h4>
-          <p>Every wireless note payload is encrypted mid-air using hardware-accelerated AES-256-CTR with constant-time Encrypt-then-MAC (`HMAC-SHA256`) and 12-byte random nonces.</p>
+          <h4>1. Zero Software on Hospital PCs</h4>
+          <p>The Pepper&trade; USB receiver plugs into a standard USB port and operates solely as an encrypted hardware keyboard interface—no software downloads, browser plugins, or hospital network changes required.</p>
         </div>
         <div class="ciso-card">
-          <h4>2. Salted PBKDF2 NVS &amp; Lockout</h4>
-          <p>Dongle passkeys are salted and hashed across 10,000 iterations of `PBKDF2-HMAC-SHA256` in flash with 3-strike brute-force lockouts and immediate SRAM zeroization after paste.</p>
+          <h4>2. End-to-End Encrypted Wireless Link</h4>
+          <p>Every clinical note transmitted from the physician's authenticated mobile device to the physical USB receiver is protected with 256-bit authenticated hardware encryption and automatic memory clearing after entry.</p>
         </div>
         <div class="ciso-card">
-          <h4>3. 1-Way `PT-XXXXXXXXXX` Tokens</h4>
-          <p>Longitudinal episode tracking uses irreversible 256-bit `HMAC-SHA256` patient hashes (`PT-XXXXXXXXXX`) so productivity and referral ledgers contain zero identifiable PHI at rest.</p>
+          <h4>3. HIPAA BAA Zero-Retention Cloud AI</h4>
+          <p>Clinical note structuring runs strictly inside a dedicated HIPAA Business Associate Agreement (BAA) cloud environment with zero persistent storage of patient audio, photos, or clinical text.</p>
         </div>
         <div class="ciso-card">
-          <h4>4. Dual-Bank Fail-Safe OTA</h4>
-          <p>Dual-partition `v1.5.0` ESP32-S3 firmware verifies 256-bit SHA-256 signatures before atomic boot switchover—delivering 4-second USB or 25-second wireless updates with zero brick risk.</p>
+          <h4>4. De-Identified Billing &amp; wRVU Logs</h4>
+          <p>Monthly productivity and billing audit logs use irreversible one-way encounter tokens—never storing patient names, dates of birth, or medical record numbers at rest.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="pricing" class="section section-alt">
+  <section id="enrollment" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow-pill">Transparent Physician &amp; Group Licensing</span>
-        <h2>Built to Pay for Itself in One Clinic Half-Day</h2>
-        <p>Available for solo surgeons, private multi-specialty partnerships, and physician marketing liaisons.</p>
+        <span class="eyebrow-pill">Practice Access &amp; Founding Physician Enrollment</span>
+        <h2>Get Your Office Started Today</h2>
+        <p>ReferralNet&trade; is 100% free forever for physician offices. Pepper&trade; is currently enrolling its initial 25 Founding Physicians by invitation.</p>
       </div>
       <div class="pricing-grid">
-        <div class="price-card">
-          <div>
-            <span class="product-tag">Core Surgeon Tier</span>
-            <h3>Pepper&trade; Clinical</h3>
-            <div class="price-amount">$199 <span>/ month per clinician</span></div>
-            <p style="font-size:0.9rem; color:var(--slate-400); margin-bottom:1.25rem;">Complete clinical charting speed, fair-pay wRVU modifier coaching, and monthly clawback auditing.</p>
-            <ul class="feature-list">
-              <li>Pre-flashed <strong>Pepper&trade; ESP32-S3 Dongle</strong> (`v1.5.0` Dual-Bank OTA)</li>
-              <li>&lt;1s Rich-Text &amp; Citrix/Epic/Meditech Turbo Paste + Section Stepper</li>
-              <li>Clinic/Consult/Floor &amp; Operative Note Master AI Engines</li>
-              <li>Personal <strong>🌶️ Pepper Dashboard</strong> + Monthly wRVU Clawback Auditor</li>
-            </ul>
-          </div>
-          <a href="mailto:ryan@gunterindustries.com?subject=Pepper%20Core%20Surgeon%20Tier%20Inquiry" class="btn btn-outline" style="width:100%;">Request Pepper&trade; Onboarding</a>
-        </div>
-
         <div class="price-card featured">
           <div>
-            <span class="product-tag">Most Popular &bull; Practice Growth Suite</span>
-            <h3>Pepper&trade; + Salt&trade;</h3>
-            <div class="price-amount">$299 <span>/ month per clinician</span></div>
-            <p style="font-size:0.9rem; color:var(--slate-400); margin-bottom:1.25rem;">Combines Pepper&trade; clinical charting with the full Salt&trade; Empirical Bayesian Physician Liaison CRM.</p>
+            <span class="product-tag">Complimentary for All Medical Offices</span>
+            <h3>🕸️ ReferralNet&trade; Practice Access</h3>
+            <div class="price-amount">$0 &bull; Free Forever <span>For Physicians &amp; Designated Office Referral Specialists</span></div>
+            <p style="font-size:0.92rem; color:var(--slate-400); margin-bottom:1.25rem;">
+              We never charge doctors or clinics for ReferralNet&trade;. Simply designate your office's referral coordinator so they can look up verified in-network specialists and help keep our community directory accurate.
+            </p>
             <ul class="feature-list">
-              <li><strong>Everything in Pepper&trade; Core Tier</strong></li>
-              <li><strong>🧂 Salt&trade; 8-Factor Referring MD Winnability Leaderboard</strong></li>
-              <li><strong>4-Part Bayesian Causal Attribution</strong> &amp; Liaison Opportunity-Cost ROI</li>
-              <li>1-Click Geographic Corridor Route Optimizer + Google Maps Feeder Scout</li>
-              <li>Dual-Engine Bayesian + Machine Learning Count Forecasting</li>
+              <li>Instant lookup across <strong>71,700+ Greater Houston clinicians</strong></li>
+              <li><strong>13,950+ verified board certifications</strong> &amp; 1,040,000+ plan links</li>
+              <li>Patient drive-time proximity search for faster specialist scheduling</li>
+              <li>Qualifies your practice for Founding Physician priority on Pepper&trade;</li>
             </ul>
           </div>
-          <a href="mailto:ryan@gunterindustries.com?subject=Pepper%20%2B%20Salt%20Growth%20Suite%20Inquiry" class="btn btn-olive" style="width:100%;">Deploy Pepper&trade; + Salt&trade; Suite</a>
+          <a href="#referralnet" class="btn btn-olive" style="width:100%;">Designate Your Office Referral Specialist Above</a>
         </div>
 
         <div class="price-card">
           <div>
-            <span class="product-tag">Multi-Provider Groups &amp; ReferralNet™</span>
-            <h3>Group &amp; Enterprise</h3>
-            <div class="price-amount">Custom <span>/ group practice license</span></div>
-            <p style="font-size:0.9rem; color:var(--slate-400); margin-bottom:1.25rem;">Pooled group ML referral forecasting and embedded ReferralNet&trade; insurance verification.</p>
+            <span class="product-tag">Private Cohort &bull; Limited to 25 Physicians</span>
+            <h3>🌶️ Pepper&trade; Founding Beta</h3>
+            <div class="price-amount">By Invitation <span>Includes 30-Day Pilot &amp; Locked-In Founding Physician Rate</span></div>
+            <p style="font-size:0.92rem; color:var(--slate-400); margin-bottom:1.25rem;">
+              We are partnering closely with our first 25 physicians and surgical groups to refine Pepper&trade; in daily clinic and OR workflows before opening general public enrollment.
+            </p>
             <ul class="feature-list">
-              <li>Group-Pooled Machine Learning + Individual Bühlmann-Straub Shrinkage</li>
-              <li>Embedded <strong>🕸️ ReferralNet&trade;</strong> Insurance &amp; Specialist Lookup Widget</li>
-              <li>Dedicated Physician Liaison Seat &amp; Multi-Office Corridor Routing</li>
-              <li>Custom Specialty Pack Calibration (Colorectal, General, Ortho, GI, Urology)</li>
+              <li>Pre-paired <strong>Pepper&trade; Encrypted USB Receiver</strong> included</li>
+              <li>&lt;1-second hospital &amp; clinic EHR note entry + Multi-Box Op Note Stepper</li>
+              <li>Flagship Clinical &amp; Surgical AI with Stoplight Modifier Coaching</li>
+              <li>Monthly Billing Statement &amp; wRVU Reconciliation Dashboard</li>
             </ul>
           </div>
-          <a href="mailto:ryan@gunterindustries.com?subject=Gunter%20Industries%20Group%20%26%20ReferralNet%20Inquiry" class="btn btn-outline" style="width:100%;">Contact Gunter Industries</a>
+          <a href="mailto:ryan@gunterindustries.com?subject=Pepper%20Founding%20Physician%20Beta%20Invitation%20Request" class="btn btn-outline" style="width:100%;">Request Founding Beta Invitation</a>
         </div>
       </div>
     </div>
@@ -400,7 +410,7 @@
     <div class="footer-inner">
       <div>
         <strong style="color:var(--white); font-size:0.98rem;">Gunter Industries LLC</strong> &bull; Austin &amp; Greater Houston, Texas<br />
-        <span>Founded by <a href="https://www.ryanguntermd.com" target="_blank" rel="noopener noreferrer" style="color:var(--olive-bright); text-decoration:none; font-weight:600;">Ryan D. Gunter, MD, MPH</a> &bull; Pepper&trade;, Salt&trade;, and ReferralNet&trade; are trademarks of Gunter Industries LLC.</span>
+        <span>Founded by <a href="https://ryanguntermd.com" target="_blank" rel="noopener noreferrer" style="color:var(--olive-bright); text-decoration:none; font-weight:600;">Ryan D. Gunter, MD, MPH</a> &bull; Pepper&trade;, ReferralNet&trade;, and Salt&trade; (Coming Soon) are trademarks of Gunter Industries LLC.</span>
       </div>
       <div>
         <span>&copy; 2026 Gunter Industries LLC. All rights reserved.</span>
@@ -409,6 +419,11 @@
   </footer>
 
   <script>
+    /**
+     * WHAT: Updates the Practice Pay & Charting Time Calculator in real time.
+     * WHY:  Demonstrates clear, practical wRVU and time-saved value to physicians
+     *       and practice managers without exposing internal pricing numbers.
+     */
     function updateRoi() {
       const visitsPerWk = parseInt(document.getElementById('rngEncounters').value, 10) || 45;
       const ratePerWrvu = parseInt(document.getElementById('rngRate').value, 10) || 65;
@@ -420,13 +435,34 @@
       const protectedWrvu = Math.round(annualEncounters * 0.52);
       const protectedDollars = Math.round(protectedWrvu * ratePerWrvu);
       const hoursSaved = Math.round((annualEncounters * 9.0) / 60);
-      const annualCost = 199 * 12;
-      const roiMultiple = Math.max(1, Math.round(protectedDollars / annualCost));
       document.getElementById('outDollars').textContent = '+$' + protectedDollars.toLocaleString() + ' / yr';
       document.getElementById('outWrvu').textContent = '+' + protectedWrvu.toLocaleString() + ' Protected wRVUs / yr';
       document.getElementById('outHours').textContent = hoursSaved.toLocaleString() + ' hrs/yr';
-      document.getElementById('outMultiple').textContent = roiMultiple + 'x';
     }
+
+    /**
+     * WHAT: Packages the ReferralNet Office Referral Specialist registration form
+     *       into a pre-addressed registration email to Gunter Industries.
+     * WHY:  Zero-backend static form that collects zero patient PHI and works
+     *       reliably on GitHub Pages.
+     */
+    function submitCoordinatorSignup(e) {
+      e.preventDefault();
+      const doc = document.getElementById('rnDoctorName').value.trim();
+      const coord = document.getElementById('rnCoordName').value.trim();
+      const email = document.getElementById('rnCoordEmail').value.trim();
+      const spec = document.getElementById('rnSpecialty').value.trim() || 'Greater Houston';
+      const subject = encodeURIComponent('ReferralNet Free Practice Coordinator Registration — ' + doc);
+      const body = encodeURIComponent(
+        'Please register our designated Office Referral Specialist for free ReferralNet access:\n\n' +
+        'Physician / Practice Name: ' + doc + '\n' +
+        'Designated Referral Specialist Name: ' + coord + '\n' +
+        'Referral Specialist Work Email: ' + email + '\n' +
+        'Specialty & Location: ' + spec + '\n'
+      );
+      window.location.href = 'mailto:ryan@gunterindustries.com?subject=' + subject + '&body=' + body;
+    }
+
     updateRoi();
   </script>
 </body>
