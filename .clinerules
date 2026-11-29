@@ -66,7 +66,7 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
 
 ## 3. Custom Slash Shortcuts
 
-### `/rdresume` (All-Product Mission Control Dashboard & Parallel Window Launcher)
+### `/rdresume` (All-Product Mission Control Dashboard, Dependency + Deadline Prioritizer & Parallel Window Launcher)
 When I type `/rdresume`, treat it as:
 "1. In ONE single batched `read_files` call (`~1,800 tokens` total), read:
    - `c:\code\Gunter-Industries\memory-bank\activeContext.md`
@@ -75,8 +75,11 @@ When I type `/rdresume`, treat it as:
    - `c:\code\ryanguntermd-com\memory-bank\activeContext.md`
    - `c:\code\gunterindustries-com\memory-bank\activeContext.md`
    (plus any new registered project folder's `memory-bank/activeContext.md`).
-2. If we are inside **Master HQ (`c:\code\Gunter-Industries`)**: Display a concise, tagged **Master Mission Control Menu** (`[HQ]`, `[P]`, `[R]`, `[W]`, `[G]`) showing where each product stands and its #1 Immediate Next Step, then ask which project(s) I want to work on today. As soon as I confirm which project(s) to work on in parallel, automatically pop open their preset VS Code windows using `code -n \"c:\code\<Folder>\" \"c:\code\<Folder>\memory-bank\activeContext.md\"` so I can plan in Window B while Window A runs Act Mode with isolated token budgets.
-3. If we are inside a **specific Product Window** (`Pepper`, `ReferralNet`, `ryanguntermd-com`, or `gunterindustries-com`): Give a 3-bullet plain-English recap of that product + any cross-product dependency from Master HQ, and ask if you should start on **Step 1** of that product's Immediate Next Steps."
+2. If we are inside **Master HQ (`c:\code\Gunter-Industries`)**: Display a concise, tagged **Master Mission Control Menu** (`[HQ]`, `[P]`, `[R]`, `[W]`, `[G]`) ranked by two executive filters:
+   - **Filter 1 (Cross-Product Dependencies):** Flag which tasks are 🟢 **Tier 1 Unblocked Critical Path** vs. 🟡 **Tier 2 Blocked by Upstream Product** vs. 🏦 **Tier 3 External Banking/Third-Party Waits**. Never recommend working on a downstream integration before its upstream foundation is built or bypassed via a local static shortcut.
+   - **Filter 2 (Shortest Path to Active Deadlines / End Goals):** Prioritize the largest AI coding lifts before active deadlines (such as the **Dec 1st Pricing Schema Change Sprint**), bypassing external banking/cloud waits by pre-writing 100% of code locally with local test harnesses and 0-token 1-click deployment scripts (`deploy-*.ps1`).
+   Then recommend the top 1–2 parallel project tracks for today and ask for confirmation. As soon as I confirm, automatically pop open their preset VS Code windows using `code -n \"c:\code\<Folder>\" \"c:\code\<Folder>\memory-bank\activeContext.md\"` so I can plan in Window B while Window A runs Act Mode with isolated token budgets.
+3. If we are inside a **specific Product Window** (`Pepper`, `ReferralNet`, `ryanguntermd-com`, or `gunterindustries-com`): Give a 3-bullet plain-English recap of that product + its role in the active Master HQ sprint/dependency chain, and ask if you should start on **Step 1** of that product's Immediate Next Steps."
 
 ### `/rdcompact` (Collision-Free Save State Across Active Product & Master HQ)
 When I type `/rdcompact`, treat it as:
