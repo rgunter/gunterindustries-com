@@ -18,11 +18,11 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
 1. **Master Orchestrator & Sibling Product Folders (`c:\code\`):**
    - **Master HQ (`c:\code\Gunter-Industries\`):** Opened as the primary Command Center workspace. Houses this master `.clinerules` file (hard-linked into every product folder), the company-wide Master Memory Bank (`memory-bank/`), the Master Ecosystem `PRD.md`, `corporate-binder/` (TX SOS `#6000058198`, EIN `43-3157427`, Mercury `••7724`, Operating Agreement, W-9), and `legal-vault/` (signed employment contracts, transcripts, and lawyer defense brief). Never push `corporate-binder/` or `legal-vault/` to public GitHub.
    - **Pepper™ & Salt™ (`c:\code\Pepper\`):** ESP32-S3 Zero-Trust Hardware Dongle (`src/main.cpp`), Web App (`web/index.html`), Master Gems (`skills/`), and Google Sheet v5.1 / Salt™ CRM (`pepper-referral-webhook.gs`).
-   - **ReferralNet™ (`c:\code\Insurance Plan Database\`):** Python/DuckDB Houston Specialist & Insurance Plan Routing Engine (`referralnet_server.py`, `templates/referralnet_ui.html`, `13,879+` verified board certification badges).
+   - **ReferralNet™ (`c:\code\ReferralNet\`):** Python/DuckDB Houston Specialist & Insurance Plan Routing Engine (`referralnet_server.py`, `templates/referralnet_ui.html`, `13,879+` verified board certification badges).
    - **RyanGunterMD.com (`c:\code\ryanguntermd-com\`):** Personal Colorectal Surgery Patient Acquisition Website (`https://ryanguntermd.com`).
    - **GunterIndustriesLLC.com (`c:\code\gunterindustries-com\`):** Official B2B Commercial Storefront for Pepper™, Salt™, and ReferralNet™ (`https://www.gunterindustriesllc.com`).
 2. **Hard-Linked `.clinerules` & New Project Registration Law (CRITICAL):**
-   - `c:\code\Gunter-Industries\.clinerules` is hard-linked (`New-Item -ItemType HardLink -Force`) into every product folder (`c:\code\Pepper\.clinerules`, `c:\code\Insurance Plan Database\.clinerules`, `c:\code\ryanguntermd-com\.clinerules`, `c:\code\gunterindustries-com\.clinerules`). Whenever you edit `c:\code\Gunter-Industries\.clinerules`, immediately re-run the hard-link sync command across all product folders so the physical file link never breaks.
+   - `c:\code\Gunter-Industries\.clinerules` is hard-linked (`New-Item -ItemType HardLink -Force`) into every product folder (`c:\code\Pepper\.clinerules`, `c:\code\ReferralNet\.clinerules`, `c:\code\ryanguntermd-com\.clinerules`, `c:\code\gunterindustries-com\.clinerules`). Whenever you edit `c:\code\Gunter-Industries\.clinerules`, immediately re-run the hard-link sync command across all product folders so the physical file link never breaks.
    - **Starting a New Project via Master HQ:** Whenever Dr. Gunter starts a new project or subfolder through Master HQ, automatically create its folder, hard-link `c:\code\Gunter-Industries\.clinerules` into it, scaffold all 8 core documents (`PRD.md` + 7 `memory-bank/*.md` files), and register a dedicated `## [TAG]` section for it inside `c:\code\Gunter-Industries\memory-bank\activeContext.md` and `c:\code\Gunter-Industries\PRD.md`.
 3. **Standardized 8-File Blueprint Across Every Folder (Always Backed Up to GitHub):**
    - Every folder above maintains the exact same 8 core documents (NEVER add `PRD.md` or `memory-bank/` to `.gitignore` in any Gunter Industries project — always back them up to GitHub):
@@ -35,7 +35,7 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
      7. `memory-bank/projectbrief.md` (Executive mission & scope boundaries)
      8. `memory-bank/techContext.md` (Tech stack, hosting, APIs & security boundaries)
 4. **Zero-Command Auto-Resume & Multi-Window Parallel Planning Workflow (Token-Efficient):**
-   - **Auto-Resume on Turn 1 of Any Product Window:** If a brand-new task starts in any product folder (`Pepper`, `Insurance Plan Database`, `ryanguntermd-com`, `gunterindustries-com`) and Dr. Gunter immediately asks a question or proposes a plan without typing `/rdresume`, your VERY FIRST tool call MUST batch-read that folder's `memory-bank/activeContext.md` AND `c:\code\Gunter-Industries\memory-bank\activeContext.md` alongside any needed source files.
+   - **Auto-Resume on Turn 1 of Any Product Window:** If a brand-new task starts in any product folder (`Pepper`, `ReferralNet`, `ryanguntermd-com`, `gunterindustries-com`) and Dr. Gunter immediately asks a question or proposes a plan without typing `/rdresume`, your VERY FIRST tool call MUST batch-read that folder's `memory-bank/activeContext.md` AND `c:\code\Gunter-Industries\memory-bank\activeContext.md` alongside any needed source files.
    - **On-Demand Only for Heavy Docs:** Only read `PRD.md`, `c4Architecture.md`, `systemPatterns.md`, `productContext.md`, `projectbrief.md`, or `techContext.md` when planning architecture, cross-product integration, cloud BAA, or commercial licensing.
 5. **Trust Disk Over Docs & Zero-Waste Tool Calls:**
    - Always read target source files on disk before editing.
@@ -55,8 +55,8 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
 5. **CISO-Grade BLE & Webhook Security:** Default passkey `"1927"` in git-ignored `include/secrets.h`, salted NVS `PBKDF2-HMAC-SHA256` (`kdf_v2`), `A2:` AES-256-CTR + Encrypt-then-MAC (`HMAC-SHA256`) BLE payloads, SRAM zeroization on disconnect, and separated Cloud Dashboard Secret for Google Sheets.
 6. **Master Gems Source of Truth (`c:\code\Pepper\skills\` ONLY):** `pepper-clinic-consult-floor/SKILL.md`, `pepper-op-note/SKILL.md`, and `pepper-specialty-colorectal/SKILL.md` (embedded inline at the bottom of both Master Gems). Never fabricate clinical metrics (use `[INSERT: ...]`).
 
-### B. ReferralNet™ Python & DuckDB Guardrails (`c:\code\Insurance Plan Database\`)
-1. **Scope & Data Integrity:** Follow `c:\code\Insurance Plan Database\PRD.md` and `memory-bank/systemPatterns.md`. Never store or expose patient PHI; rely on verified TMB/ABS board certifications, CMS MRF/FHIR R4 carrier data, and OSRM spatial drive-time indexing.
+### B. ReferralNet™ Python & DuckDB Guardrails (`c:\code\ReferralNet\`)
+1. **Scope & Data Integrity:** Follow `c:\code\ReferralNet\PRD.md` and `memory-bank/systemPatterns.md`. Never store or expose patient PHI; rely on verified TMB/ABS board certifications, CMS MRF/FHIR R4 carrier data, and OSRM spatial drive-time indexing.
 
 ### C. Websites & HIPAA / HHS OCR Web Privacy Law (`c:\code\ryanguntermd-com\` & `c:\code\gunterindustries-com\`)
 1. **100% HIPAA / HHS OCR Pixel Compliance:** Never install Meta/Facebook tracking pixels, behavioral ad retargeting tags, or patient symptom-intake forms on `ryanguntermd.com` or `gunterindustries.com`. Route all patient scheduling directly to HIPAA-covered `healow.com` or `tel:7137900600`.
@@ -71,12 +71,12 @@ When I type `/rdresume`, treat it as:
 "1. In ONE single batched `read_files` call (`~1,800 tokens` total), read:
    - `c:\code\Gunter-Industries\memory-bank\activeContext.md`
    - `c:\code\Pepper\memory-bank\activeContext.md`
-   - `c:\code\Insurance Plan Database\memory-bank\activeContext.md`
+   - `c:\code\ReferralNet\memory-bank\activeContext.md`
    - `c:\code\ryanguntermd-com\memory-bank\activeContext.md`
    - `c:\code\gunterindustries-com\memory-bank\activeContext.md`
    (plus any new registered project folder's `memory-bank/activeContext.md`).
 2. If we are inside **Master HQ (`c:\code\Gunter-Industries`)**: Display a concise, tagged **Master Mission Control Menu** (`[HQ]`, `[P]`, `[R]`, `[W]`, `[G]`) showing where each product stands and its #1 Immediate Next Step, then ask which project(s) I want to work on today. As soon as I confirm which project(s) to work on in parallel, automatically pop open their preset VS Code windows using `code -n \"c:\code\<Folder>\" \"c:\code\<Folder>\memory-bank\activeContext.md\"` so I can plan in Window B while Window A runs Act Mode with isolated token budgets.
-3. If we are inside a **specific Product Window** (`Pepper`, `Insurance Plan Database`, `ryanguntermd-com`, or `gunterindustries-com`): Give a 3-bullet plain-English recap of that product + any cross-product dependency from Master HQ, and ask if you should start on **Step 1** of that product's Immediate Next Steps."
+3. If we are inside a **specific Product Window** (`Pepper`, `ReferralNet`, `ryanguntermd-com`, or `gunterindustries-com`): Give a 3-bullet plain-English recap of that product + any cross-product dependency from Master HQ, and ask if you should start on **Step 1** of that product's Immediate Next Steps."
 
 ### `/rdcompact` (Collision-Free Save State Across Active Product & Master HQ)
 When I type `/rdcompact`, treat it as:
@@ -88,7 +88,7 @@ When I type `/rdcompact`, treat it as:
 
 ### `/rdgit` (Commit & Push Active Product Repo)
 When I type `/rdgit`, treat it as:
-"Stage, commit, and push all changes in the active product repository (`c:\code\Pepper`, `c:\code\ryanguntermd-com`, `c:\code\gunterindustries-com`, or `c:\code\Insurance Plan Database`) to its respective GitHub remote—verifying `include/secrets.h`, `corporate-binder/`, and `legal-vault/` are never pushed publicly. Tell me in plain English once the push succeeds."
+"Stage, commit, and push all changes in the active product repository (`c:\code\Pepper`, `c:\code\ryanguntermd-com`, `c:\code\gunterindustries-com`, or `c:\code\ReferralNet`) to its respective GitHub remote—verifying `include/secrets.h`, `corporate-binder/`, and `legal-vault/` are never pushed publicly. Tell me in plain English once the push succeeds."
 
 ### `/rdbuild` (Fast 16-Thread Pepper Firmware Compile & Size Check)
 When I type `/rdbuild`, treat it as:
