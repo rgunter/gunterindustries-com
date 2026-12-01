@@ -7,22 +7,22 @@
 
 ---
 
-## 1. Executive Summary & Plain-English Positioning ("By Physicians, For Physicians")
+## 1. Executive Summary & Plain-English Positioning ("By a Practitioner, For Practitioners")
 `GunterIndustriesLLC.com` is the official corporate and B2B product showcase for **Gunter Industries LLC**.
 
-To maximize credibility with practicing physicians, practice managers, and hospital compliance officers—while protecting proprietary trade secrets and patent timelines—the website follows four strict communication and commercial laws:
-1. **Plain-English Clarity (Zero Overwhelming Tech Jargon, Zero Reverse-Engineering Leakage):**
-   - Explains *what* our tools accomplish for doctors, practice managers, and hospital compliance officers in clear, everyday healthcare language.
-   - Never exposes underlying hardware chip part numbers, clipboard transfer protocols, database engines, scraper logic, or statistical formulas that could overwhelm non-technical buyers or help competitors reverse-engineer Gunter Industries IP.
+To maximize credibility with practicing physicians (MDs/DOs), nurse practitioners (NPs), physician assistants (PAs), practice managers, and hospital compliance officers—while protecting proprietary trade secrets and patent timelines—the website follows four strict communication and commercial laws:
+1. **Plain-English Clarity & Practitioner-Inclusive Positioning ("By a Practitioner, For Practitioners"):**
+   - Explicitly welcomes **Physicians (MDs/DOs), Nurse Practitioners (NPs), Physician Assistants (PAs), and Practice Staff** across primary care and specialty settings so mid-level practitioners are never alienated by physician-only phrasing.
+   - Explains *what* our tools accomplish in clear, everyday healthcare language while never exposing underlying hardware chip part numbers, clipboard transfer protocols, database engines, scraper logic, or statistical formulas.
 2. **Focused 2-Flagship Rollout (**Pepper™** + **ReferralNet™**, with **Salt™** as a 1-Line "Coming Soon" Badge):**
    - We only advertise products that are real, battle-tested, and ready today (**Pepper™** and **ReferralNet™**).
-   - **Salt™** is listed strictly as a simple, unpriced 1-line badge (*"🧂 Salt™ — Physician Liaison CRM (Coming Soon)"*) so there is zero overpromising and zero price negotiation over future features.
-3. **ReferralNet™ Is 100% Free Forever for Physician Practices (Coordinator Ground-Truthing Flywheel):**
-   - Doctors and medical practices **never** pay for **ReferralNet™**.
-   - The primary call-to-action on the website invites every visiting physician or practice manager—whether or not they join Pepper™—to **designate and register their office's Referral Specialist / Coordinator for free**.
-   - As designated office referral coordinators use ReferralNet™ daily across Greater Houston (`71,721+` clinicians, `13,950+` primary-source verified board badges, `1,043,369+` plan links across `23` carrier pipelines), their real-world ground-truthing exposes "ghost network" inaccuracies. Gunter Industries monetizes ReferralNet™ by selling directory accuracy audits to insurance carriers—never by charging doctors.
-4. **Pepper™ Invite-Only Founding Physician Beta (No Public Dollar Price Tag on the Website):**
-   - Public website visitors see **Pepper™ Clinical** as an **Invite-Only Founding Physician Beta (Strictly Limited to the First 25 Physicians)** with a *"Request Founding Beta Invitation"* call to action and **zero published dollar price** on the public site.
+   - **Salt™** is listed strictly as a simple, unpriced 1-line badge (*"🧂 Salt™ — Practice & Clinician Liaison CRM (Coming Soon)"*) so there is zero overpromising and zero price negotiation over future features.
+3. **ReferralNet™ Is 100% Free Forever for Medical Practices (Coordinator Ground-Truthing Flywheel):**
+   - Practitioners (MDs, DOs, NPs, PAs) and medical practices **never** pay for **ReferralNet™**.
+   - The primary call-to-action on the website invites every visiting practitioner or practice manager—whether or not they join Pepper™—to **designate and register their office's Referral Specialist / Coordinator for free**.
+   - As designated office referral coordinators use ReferralNet™ daily across Greater Houston (`72,610+` clinicians, `13,950+` primary-source verified board/national badges including TMB, ABMS, ANCC, and NCCPA, `935,557+` plan links across `23` carrier pipelines), their real-world ground-truthing exposes "ghost network" inaccuracies. Gunter Industries monetizes ReferralNet™ by selling directory accuracy audits to insurance carriers—never by charging practitioners.
+4. **Pepper™ Invite-Only Founding Practitioner Beta (No Public Dollar Price Tag on the Website):**
+   - Public website visitors see **Pepper™ Clinical** as an **Invite-Only Founding Practitioner Beta (Strictly Limited to the First 25 Practitioners — MDs, DOs, NPs & PAs)** with a *"Request Founding Beta Invitation"* call to action and **zero published dollar price** on the public site.
    - Keeping dollar figures off the public website protects pricing flexibility, creates insider word-of-mouth prestige, and keeps competitors, hospital administrators, and insurance carriers in the dark.
 
 ---

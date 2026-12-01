@@ -53,9 +53,10 @@ Write-Host ("Current Live index.html Mode : " + ($(if ($isCurrentlyStealth) { "S
 # Validate full-site-draft.html key guardrails before any operation
 $publicContent = Get-Content -LiteralPath $PublicFile -Raw
 $checks = @(
-    @{ Name = "Pepper(TM) Founding Physician Beta Showcase"; Pattern = "Founding Physician" },
+    @{ Name = "By a Practitioner, For Practitioners Branding"; Pattern = "By a Practitioner, For Practitioners" },
+    @{ Name = "Pepper(TM) Founding Practitioner Beta Showcase"; Pattern = "Founding Practitioner" },
     @{ Name = "ReferralNet(TM) 100% Free Practice Coordinator Registration"; Pattern = "ReferralNet" },
-    @{ Name = "Salt(TM) Coming Soon Badge (No Salt Pricing)"; Pattern = "Physician Liaison CRM" },
+    @{ Name = "Salt(TM) Coming Soon Badge (No Salt Pricing)"; Pattern = "Liaison CRM" },
     @{ Name = "Zero Public Dollar Price on Pepper(TM)"; Pattern = '^(?!.*\$199)[\s\S]*$' }
 )
 

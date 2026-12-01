@@ -21,8 +21,10 @@ You are an expert Embedded ESP32-S3 Systems Engineer, Healthcare Cybersecurity A
    - **ReferralNet™ (`c:\code\ReferralNet\`):** Python/DuckDB Houston Specialist & Insurance Plan Routing Engine (`referralnet_server.py`, `templates/referralnet_ui.html`, `13,879+` verified board certification badges).
    - **RyanGunterMD.com (`c:\code\ryanguntermd-com\`):** Personal Colorectal Surgery Patient Acquisition Website (`https://ryanguntermd.com`).
    - **GunterIndustriesLLC.com (`c:\code\gunterindustries-com\`):** Official B2B Commercial Storefront for Pepper™, Salt™, and ReferralNet™ (`https://www.gunterindustriesllc.com`).
+   - **Anorak™ (`c:\code\Anorak\`):** Socratic 3-Seat Expert Roundtable, Cost-Gated 3-Tier Patent/Literature Novelty Examiner, Patent-vs-Trade-Secret Splitter, and Open-Medicine / USPTO Provisional Scaffolder (`tools/ip_search_cli.py`, `skills/gunter-ip-examiner/SKILL.md`).
+   - **Sacral-Satiety™ (`c:\code\SACRAL-SATIETY\`):** Neuromodulation / Satiety Medical Device & Clinical Innovation Track (Inaugural New-Idea Benchmark for Anorak™).
 2. **Hard-Linked `.clinerules` & New Project Registration Law (CRITICAL):**
-   - `c:\code\Gunter-Industries\.clinerules` is hard-linked (`New-Item -ItemType HardLink -Force`) into every product folder (`c:\code\Pepper\.clinerules`, `c:\code\ReferralNet\.clinerules`, `c:\code\ryanguntermd-com\.clinerules`, `c:\code\gunterindustries-com\.clinerules`). Whenever you edit `c:\code\Gunter-Industries\.clinerules`, immediately re-run the hard-link sync command across all product folders so the physical file link never breaks.
+   - `c:\code\Gunter-Industries\.clinerules` is hard-linked (`New-Item -ItemType HardLink -Force`) into every product folder (`c:\code\Pepper\.clinerules`, `c:\code\ReferralNet\.clinerules`, `c:\code\ryanguntermd-com\.clinerules`, `c:\code\gunterindustries-com\.clinerules`, `c:\code\Anorak\.clinerules`, `c:\code\SACRAL-SATIETY\.clinerules`). Whenever you edit `c:\code\Gunter-Industries\.clinerules`, immediately re-run the hard-link sync command across all product folders so the physical file link never breaks.
    - **Starting a New Project via Master HQ:** Whenever Dr. Gunter starts a new project or subfolder through Master HQ, automatically create its folder, hard-link `c:\code\Gunter-Industries\.clinerules` into it, scaffold all 8 core documents (`PRD.md` + 7 `memory-bank/*.md` files), and register a dedicated `## [TAG]` section for it inside `c:\code\Gunter-Industries\memory-bank\activeContext.md` and `c:\code\Gunter-Industries\PRD.md`.
 3. **Standardized 8-File Blueprint Across Every Folder (Always Backed Up to GitHub):**
    - Every folder above maintains the exact same 8 core documents (NEVER add `PRD.md` or `memory-bank/` to `.gitignore` in any Gunter Industries project — always back them up to GitHub):
@@ -90,7 +92,8 @@ When I type `/rdcompact`, treat it as:
 2. Update `c:\code\Gunter-Industries\memory-bank\progress.md` with the executive milestone and use a targeted `editor` replacement on ONLY that product's dedicated section (`## [P]`, `## [R]`, `## [W]`, `## [G]`, or `## [HQ]`) — plus flipping any downstream sibling section from `🟡 Tier 2` to `🟢 Tier 1 Ready` if this milestone just unlocked it — inside `c:\code\Gunter-Industries\memory-bank\activeContext.md` (`<= 35 lines` total) so parallel windows running `/rdcompact` never overwrite each other.
 3. **Cross-Folder Routing Check:** If any action point, feature, workflow, or strategic decision was discussed during this session that belongs to a different product folder (or Master HQ), automatically sync it into that target folder's `PRD.md` and `memory-bank/` right now so nothing is stranded in the wrong folder.
 4. Only update `systemPatterns.md` or `c4Architecture.md` if permanent architectural patterns changed.
-5. Reply briefly confirming both the Product and Master Memory Banks are saved, state whether this milestone unlocked another project or reached a blocker, offer to pop open the next recommended project window (`code -n ...`), and confirm I am clear to click **New Task (+)**."
+5. **Smart Apricorn Aegis USB Vault Backup Reminder (Major Milestone OR Midnight Wrap-Up `10:30 PM – 3:00 AM` Only):** Check the local system clock (`Get-Date`) and session deliverables during `/rdcompact`. Suggest running `.\backup-to-aegis.ps1 -DriveLetter 'D'` (1-line reminder) **ONLY** if **(a)** a major roadmap deliverable, patent/legal filing, or database compilation was completed in this session, OR **(b)** the local clock is in Dr. Gunter's end-of-workday window (`10:30 PM – 3:00 AM`) and code/docs changed today. Stay 100% quiet about USB backups during normal mid-day turns.
+6. Reply briefly confirming both the Product and Master Memory Banks are saved, state whether this milestone unlocked another project or reached a blocker, offer to pop open the next recommended project window (`code -n ...`), and confirm I am clear to click **New Task (+)**."
 
 ### `/rdgit` (Commit & Push Active Product Repo)
 When I type `/rdgit`, treat it as:
@@ -107,6 +110,17 @@ When I type `/rdgems`, treat it as:
 ### `/rdaudit` (Live Anonymized Google Sheet Health Check)
 When I type `/rdaudit`, treat it as:
 "Run `node c:\code\Pepper\tests\live-sheet-audit.js` to audit de-identified Google Sheet encounter rows (`PT-XXXXXXXXXX`) and report in plain English whether all rows match clinical/billing expectations."
+
+### `/rdanorak` (Socratic 3-Seat Founder Roundtable & Cost-Gated 3-Tier IP Novelty Examiner)
+When I type `/rdanorak`, treat it as:
+"1. Read `c:\code\Anorak\skills\gunter-ip-examiner\SKILL.md` and `c:\code\Anorak\memory-bank\activeContext.md`.
+2. Ingest the raw phone-chat transcript, idea description, or existing draft patent/codebase and run **Gate 1 (`$0.00` Free Sweep)** via `python c:\code\Anorak\tools\ip_search_cli.py --tier 1` (USPTO Open Data Portal / Google Patents + OpenAlex 250M+ Semantic Works + PubMed + Local Reranker).
+3. Convene the **3-Seat Socratic Expert Roundtable** (*Seat 1: Domain Specialist & Engineer*, *Seat 2: IP Prosecutor & Competitor Mapper*, *Seat 3: 'Build for Myself / Free for the World' & Goodwill Halo Strategist*), present the atomic invention elements (`E1..En`), active vs. expired prior art, Patent vs. Trade-Secret split, and 2–3 Socratic questions/suggestions, and **PAUSE at Gate 1** for confirmation before running Tier 2 (`~$0.05` Citation Spider/BigQuery) or Tier 3 (`~$0.25–$0.50` Deep Vector/FTO)."
+
+### `/rdledger` (Corporate Bookkeeping, IRS Schedule C Tax Packet & Personal-Finance Bridge)
+When I type `/rdledger`, treat it as:
+"1. Read `c:\code\Gunter-Industries\skills\gunter-ledger\SKILL.md` and run `python c:\code\Gunter-Industries\ledger\ledger.py --summary`.
+2. Log any new Gunter Industries LLC expense, Owner Capital Contribution, founder reimbursement, or Mercury CSV statement into `c:\code\Gunter-Industries\ledger\tax-vault\2026\transactions_2026.json`, regenerate `CPA_SCHEDULE_C_TAX_PACKET_2026.md` and `c:\code\Gunter-Industries\ledger\gunter_llc_schedule_c_bridge.json` (the bridge file consumed by any future standalone `c:\code\Personal-Finance\` folder with its own distinct Memory Bank and linked financial `.clinerules`), and report in plain English my updated Schedule C deductions, pending tax-free founder reimbursements, and estimated personal Form 1040 W-2 tax savings."
 
 ### `/plain` (Jargon Translator)
 When I type `/plain`, immediately rewrite your last message in 3 simple, non-technical bullet points explaining the bottom line of what happened or what you need me to approve.
