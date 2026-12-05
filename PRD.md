@@ -7,6 +7,16 @@
 
 ---
 
+## 0. PRD Master Roadmap & Phase Checklist (`[x]` Done / `[🟡]` In Progress / `[ ]` Remaining)
+- `[x]` **Phase 1 — HTTPS Stealth Teaser Launch (`index.html`, `stealth-teaser.html`):** Live on `https://www.gunterindustriesllc.com` with valid Let's Encrypt HTTPS and zero IP leakage while USPTO provisionals are filed.
+- `[x]` **Phase 2 — Practitioner-Inclusive Full Commercial Storefront (`full-site-draft.html` — "By a Practitioner, For Practitioners"):** Welcomes MDs, DOs, NPs, PAs, and Practice Staff; highlights **ReferralNet™ (`100% Free Forever` — Designate Your Office Referral Specialist)**, **Pepper™ (`Invite-Only 25-Practitioner Founding Beta` with Walk-and-Talk AES-256 Vault & zero public price tag)**, and **Salt™ (`1-Line Coming Soon Badge`)**.
+- `[x]` **Phase 3 — 0-Token 1-Click Stealth/Public Switcher (`deploy-toggle-stealth.ps1`):** Automated 4-guardrail IP/commercial audit passing `-DryRun`.
+- `[ ]` **Phase 4 — Public Storefront Cutover & Domain Follow-Ups:**
+  - `[ ]` Run `.\deploy-toggle-stealth.ps1 -Mode Public -Push` once `09_USPTO.pdf` and `10_USPTO.pdf` are e-filed.
+  - `[ ]` Switch Squarespace billing card to Mercury (`••7724`) once `$1,000` ACH clears & monitor `gunterindustries.com` drop after **Dec 29, 2026**.
+
+---
+
 ## 1. Executive Summary & Plain-English Positioning ("By a Practitioner, For Practitioners")
 `GunterIndustriesLLC.com` is the official corporate and B2B product showcase for **Gunter Industries LLC**.
 

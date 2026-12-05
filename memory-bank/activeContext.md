@@ -9,7 +9,7 @@ We completed **`[G1]`** and upgraded the entire commercial storefront (`c:\code\
 - **Cross-Folder Strategic Sync (`c:\code\Gunter-Industries\.clinerules`, `Pepper`, `ReferralNet`, `Gunter-Industries`):** Added the universal **Cross-Folder Routing & Sync Law** to `.clinerules` and synced the Pepper™ 3-Stage Cohort Stair-Step Pricing (`30-day pilot` ➔ `$99/mo` Founding Beta ➔ `$149/mo` Cohort 2 ➔ `$199/mo` Retail), **Carbon** flagship AI baseline, hardware scale-up plan, ReferralNet™ carrier-audit monetization rule, and USPTO Provisional Patent / Munsch Hardt legal roadmap across all folders.
 
 ## 3. Active Issues / Blockers
-- **Corporate Domain & Card Follow-Ups:** Switch Squarespace billing card to Mercury (`Account ••7724`) once the `$1,000` ACH clears, and monitor `gunterindustries.com` expiration after **Dec 29, 2026**.
+- **🟢 Dependency Unlocked (`Mercury ••7724` Funded Dec 4):** Switch Squarespace billing card to Mercury (`Account ••7724`), e-file `09` & `10_USPTO.pdf`, and monitor `gunterindustries.com` expiration after **Dec 29, 2026**.
 
 ## 4. Immediate Next Steps
 1. **Exit Stealth Mode Whenever Ready (`c:\code\gunterindustries-com\deploy-toggle-stealth.ps1`):** Run `.\deploy-toggle-stealth.ps1 -Mode Public -Push` in 1 click whenever ready to switch `https://www.gunterindustriesllc.com` from Stealth Mode to the full storefront.
